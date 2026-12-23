@@ -1,0 +1,83 @@
+{
+ "exact_duplicates": [],
+ "near_duplicates": [
+  [
+   "one_word_sub",
+   "ows-92",
+   "ows-93",
+   0.75
+  ]
+ ],
+ "same_concept": [],
+ "repeated_stems_ge4": [
+  [
+   "antonym",
+   "which option is opposite",
+   8
+  ],
+  [
+   "synonym",
+   "which word is closest",
+   5
+  ]
+ ],
+ "repeated_option_sets": [
+  [
+   "ows-196",
+   "ows-197"
+  ],
+  [
+   "prep-138",
+   "prep-139",
+   "prep-151",
+   "prep-153",
+   "prep-158"
+  ],
+  [
+   "prep-140",
+   "prep-143"
+  ],
+  [
+   "prep-141",
+   "prep-154"
+  ],
+  [
+   "prep-144",
+   "prep-160"
+  ],
+  [
+   "prep-145",
+   "prep-148"
+  ],
+  [
+   "prep-156",
+   "prep-157"
+  ]
+ ],
+ "study_exact": [],
+ "study_near": [],
+ "study_same_opening_same_word": [],
+ "study_same_structure_same_word": [],
+ "definition_vs_study_meaning": [],
+ "structural_problems": [],
+ "counts": {
+  "analogy": 96,
+  "antonym": 198,
+  "correct_spelling": 110,
+  "english_definition": 165,
+  "fill_blank": 133,
+  "find_correct_word": 168,
+  "find_odd_word": 208,
+  "group_verbs": 64,
+  "one_word_sub": 154,
+  "phrases_idioms": 70,
+  "prepositions": 30,
+  "synonym": 202
+ },
+ "position_distribution": {
+  "1": 399,
+  "0": 410,
+  "2": 396,
+  "3": 393
+ }
+}

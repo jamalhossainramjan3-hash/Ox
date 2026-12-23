@@ -1,0 +1,6 @@
+{
+  "name": "IBA VocabMaster - English Prep & PWA",
+  "description": "Comprehensive 106-day IBA English preparation app featuring 1,583 vocabulary words, timed mock tests, odd words, synonyms, antonyms, group verbs, sentence completion, one-word substitutions, flashcards, sound effects, word games, and Netlify deploy export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
